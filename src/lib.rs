@@ -1,4 +1,9 @@
 //! Produce bounded summaries locally. Only share a reviewed result.
+// Copyright (C) 2026 lnn882700-code
+// SPDX-License-Identifier: GPL-3.0-only
+// Additional attribution terms under GPL-3.0
+// Section 7(b) apply. See NOTICE.
+
 #![forbid(unsafe_code)]
 pub mod core;
 pub use crate::core::*;
