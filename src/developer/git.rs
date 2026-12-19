@@ -1,3 +1,8 @@
+// Copyright (C) 2026 lnn882700-code
+// SPDX-License-Identifier: GPL-3.0-only
+// Additional attribution terms under GPL-3.0
+// Section 7(b) apply. See NOTICE.
+
 use crate::{Issue, Report, core::Summary};
 pub const MAX: usize = 16 * 1024 * 1024;
 fn number(b: &[u8]) -> Result<u64, Issue> {

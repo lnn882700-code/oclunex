@@ -1,3 +1,8 @@
+// Copyright (C) 2026 lnn882700-code
+// SPDX-License-Identifier: GPL-3.0-only
+// Additional attribution terms under GPL-3.0
+// Section 7(b) apply. See NOTICE.
+
 use oclunex::{Report, screening, terminal};
 use std::{hint::black_box, time::Instant};
 fn run(name: &str, n: u32, mut f: impl FnMut()) {
