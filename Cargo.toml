@@ -1,0 +1,34 @@
+[package]
+name = "oclunex"
+version = "0.5.0"
+edition = "2024"
+license = "GPL-3.0-only"
+publish = false
+description = "Local privacy summaries for diagnostics, changes and metadata"
+
+[features]
+default = ["security","git","cli"]
+security = []
+git = []
+json = ["dep:serde","dep:serde_json"]
+developer = ["git","json"]
+cli = []
+full = ["security","developer","cli"]
+
+[dependencies]
+serde = {version = "1", features = ["derive"], optional = true}
+serde_json = {version = "1", optional = true}
+
+[[bin]]
+name = "oclunex"
+path = "src/cli/main.rs"
+required-features = ["cli"]
+
+[profile.release]
+lto = "thin"
+strip = "debuginfo"
+
+[[bench]]
+name = "summaries"
+harness = false
+required-features = ["security","git"]
